@@ -10,8 +10,8 @@ It features a minimalistic bootstrap file to run tests, which has access to the 
 Change the following properties in `composer.json`:
 1. `name` 
 2. `authors`
-3. `autoload.psr-4.YourProject\\`
-4. `autoload-dev.ps4-4.YourProject\\Tests\\`
+3. `autoload.psr-4.FileUtils\\`
+4. `autoload-dev.ps4-4.FileUtils\\Tests\\`
 
 # Placeholders (II)
 Change `AbstractDependencyInjection` namespace to match the PSR-4 namespace structure or your project
