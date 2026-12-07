@@ -20,6 +20,7 @@ abstract class AbstractFileExtension
         return match ($lowered) {
             Png::getExtensionLiteralNoDot() => new Png(),
             Jpg::getExtensionLiteralNoDot() => new Jpg(),
+            Txt::getExtensionLiteralNoDot() => new Txt(),
             default => throw new UnrecognizedImageExtensionException("Unrecognized file type: $extensionLiteral"),
         };
     }
